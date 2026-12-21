@@ -2,7 +2,7 @@
 
 **MoGraphite@a-BN for sub-2nm (20 Å) BEOL nodes. Revised from [CH-BT](https://github.com/Rverseking/CH-BT).**
 
-> **Status:** Theoretical and preliminary. Not experimentally validated. All numbers are model estimates under the assumptions in [Section 8](#8-assumptions-risks-and-limitations).
+> **Status:** Theoretical and Unverified until experimentally validated by Labs. All numbers are model estimates under the assumptions in [Section 8](#8-assumptions-risks-and-limitations).
 
 ## Contents
 
