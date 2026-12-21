@@ -6,7 +6,7 @@ At sub-2nm sizes, Cu wires are thinner than the electron mean free path, so elec
 
 **Main variant: MoGraphite@a-BN.** Multilayer graphene body, Mo end-contacts meant to reach every layer, a-BN shell. Aimed at local and lower-intermediate wiring (about 100 nm to a few µm). Also included: the original CNT@h-BN concept.
 
-> Theoretical and preliminary, with no experimental validation.
+> Theoretical until proper experimental validation.
 
 ## Full model, numbers and risks
 
