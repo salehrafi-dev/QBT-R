@@ -25,9 +25,8 @@ QBT-R revises the [CH-BT](https://github.com/Rverseking/CH-BT) model, which defi
 
 ```
 QBT-R/
-├── CNT-hBN/                 Original-style model (CH-BT concept, revised)
-├── CMOS-Compatible/
-│   └── MoGraphite-aBN/      MAIN VARIANT: Mo-contacted MLG @ a-BN
+├── Standard/                Original-style model (CH-BT concept, revised)
+├── CMOS-Compatible/         MAIN VARIANT: Mo-contacted MLG @ a-BN
 ├── QBT-Details.md           This file
 ├── LICENSE                  CERN-OHL-S-2.0
 └── README.md
